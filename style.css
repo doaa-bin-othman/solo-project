@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+    background-image: url("images/Torshov.JPG");
+    background-size: cover;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #F1FAEE;
+}
+
+.title {
+    background: #457b9d;
+    padding: 6px 20px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.inro {
+    width: 350px;
+    font-size: 17px;
+    background: #1d3557;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 0px;
+}
+
+.middle-section {
+    padding: 10px;
+    background: #F1FAEE;
+    color: #1d3557;
+}
+
+.activities {
+    display: flex;
+    justify-content: space-around;
+}
+
+.activity {
+    margin: 10px;
+    width: 200px;
+}
+
+.activity-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.activity-title {
+    margin: 20px 0px 5px 0px;
+    font-weight: bold;
+}
+
+.activity-info {
+    font-size: 14px;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+}
+
+.guide-card {
+    width: 350px;
+    background: #a8dadc;
+    border-bottom: 4px solid #1d3557;
+    border-radius: 6px;
+    margin: 40px 0px;
+    padding: 15px;
+    display: flex;
+}
+
+.guide-img {
+    width: 150px;
+    border-radius: 4px;
+}
+
+.guide-info {
+    padding: 0px 15px;
+}
